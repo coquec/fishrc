@@ -2,7 +2,7 @@ if status is-interactive
     # Commands to run in interactive sessions can go here
 
     # Directorios con ejecutables en mi cuenta.
-    fish_add_path ~/bin ~/go/bin
+    fish_add_path --path ~/bin ~/go/bin
 
     # Restore emacs keybindings removed in Fish 4.1.0.
     # See https://github.com/fish-shell/fish-shell/issues/12122
