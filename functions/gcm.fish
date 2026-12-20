@@ -1,3 +1,3 @@
-function gcm --wraps='git checkout master' --description 'alias gcm=git checkout master'
+function gcm --wraps='git checkout main' --description 'alias gcm=git checkout main'
   git checkout master $argv; 
 end
